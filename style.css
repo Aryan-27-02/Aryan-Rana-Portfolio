@@ -1,0 +1,48 @@
+
+body {
+    margin: 0;
+    background-color: #080d19;
+    color: white;
+    font-family: Arial;
+}
+
+/* Navigation */
+nav {
+    background-color: #101827;
+    padding: 20px;
+    text-align: center;
+}
+
+nav h2 {
+    color: #1685ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* All Sections */
+div {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Headings */
+h1, h2 {
+    color: #1685ff;
+}
+
+/* Paragraphs */
+p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #101827;
+    text-align: center;
+    padding: 15px;
+}
